@@ -1,0 +1,16 @@
+{
+  "modelo": "TF-IDF + Regressão Logística",
+  "acuracia": 0.5839,
+  "f1_macro": 0.5828,
+  "ic95_f1_macro": [
+    0.551,
+    0.6158
+  ],
+  "hiperparametros": {
+    "ngram": [
+      1,
+      1
+    ],
+    "C": 1
+  }
+}
