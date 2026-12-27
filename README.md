@@ -87,10 +87,12 @@ jupyter notebook              # notebooks 01, 02 e 04
 O notebook 03 (fine-tuning) roda no Google Colab com GPU (botão acima).
 Versões usadas no Colab: transformers [5.24.1], torch [2.14.1+cu130], datasets [5.0.1].
 
-## Próximos passos
-- Publicar o modelo no Hugging Face e uma demo interativa.
-- Testar em outro domínio (por exemplo, avaliações de produtos).
-- Otimizar os hiperparâmetros do BERTimbau.
+## Como rodar
+```
+pip install -r app/requirements.txt
+pip install -r app/requirements.txt
+
+```
 
 ## Autor
 Maykon Wendel · [GitHub](https://github.com/MaykonWendel)
