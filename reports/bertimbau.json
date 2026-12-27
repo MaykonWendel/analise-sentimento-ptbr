@@ -1,0 +1,16 @@
+{
+  "modelo": "BERTimbau base (fine-tuning)",
+  "acuracia": 0.7138,
+  "f1_macro": 0.7113,
+  "ic95_f1_macro": [
+    0.6788,
+    0.7409
+  ],
+  "hiperparametros": {
+    "lr": 2e-05,
+    "batch": 16,
+    "epocas": 4,
+    "max_len": 64,
+    "seed": 42
+  }
+}
