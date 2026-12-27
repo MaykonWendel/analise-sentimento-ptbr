@@ -1,0 +1,64 @@
+{
+  "bertimbau_com_hashtags": [
+    {
+      "seed": 42,
+      "sem_hashtags": false,
+      "f1_macro_val": 0.6536,
+      "f1_macro_teste": 0.7113,
+      "acuracia_teste": 0.7138
+    },
+    {
+      "seed": 43,
+      "sem_hashtags": false,
+      "f1_macro_val": 0.6702,
+      "f1_macro_teste": 0.7187,
+      "acuracia_teste": 0.7172
+    },
+    {
+      "seed": 44,
+      "sem_hashtags": false,
+      "f1_macro_val": 0.6708,
+      "f1_macro_teste": 0.716,
+      "acuracia_teste": 0.7184
+    },
+    {
+      "seed": 45,
+      "sem_hashtags": false,
+      "f1_macro_val": 0.6822,
+      "f1_macro_teste": 0.7197,
+      "acuracia_teste": 0.7172
+    },
+    {
+      "seed": 46,
+      "sem_hashtags": false,
+      "f1_macro_val": 0.6739,
+      "f1_macro_teste": 0.712,
+      "acuracia_teste": 0.708
+    }
+  ],
+  "bertimbau_sem_hashtags": [
+    {
+      "seed": 42,
+      "sem_hashtags": true,
+      "f1_macro_val": 0.6718,
+      "f1_macro_teste": 0.7253,
+      "acuracia_teste": 0.7241
+    },
+    {
+      "seed": 43,
+      "sem_hashtags": true,
+      "f1_macro_val": 0.664,
+      "f1_macro_teste": 0.6986,
+      "acuracia_teste": 0.6977
+    },
+    {
+      "seed": 44,
+      "sem_hashtags": true,
+      "f1_macro_val": 0.6652,
+      "f1_macro_teste": 0.7107,
+      "acuracia_teste": 0.7103
+    }
+  ],
+  "baseline_f1_com_hashtags": 0.5828,
+  "baseline_f1_sem_hashtags": 0.5755
+}
