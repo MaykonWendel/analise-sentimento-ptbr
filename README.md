@@ -4,6 +4,8 @@ Projeto de classificação de sentimento (positivo, neutro e negativo) em tweets
 português. Compara um baseline clássico (TF-IDF + regressão logística) com o
 fine-tuning do BERTimbau, um modelo de linguagem pré-treinado em português.
 
+🔗 **[Testar a demo](LINK_DO_APP)** · 🤗 **[Modelo no Hugging Face](https://huggingface.co/MikeMike1212/bertimbau-sentimento-ptbr)**
+
 [![Abrir no Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/MaykonWendel/analise-sentimento-ptbr/blob/main/notebooks/03_finetuning_bertimbau.ipynb)
 
 ## Resultados
