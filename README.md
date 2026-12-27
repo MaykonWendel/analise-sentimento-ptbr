@@ -90,8 +90,7 @@ Versões usadas no Colab: transformers [5.24.1], torch [2.14.1+cu130], datasets 
 ## Como rodar
 ```
 pip install -r app/requirements.txt
-pip install -r app/requirements.txt
-
+streamlit run app/app.py
 ```
 
 ## Autor
